@@ -47,7 +47,7 @@ func newHTTPLogger(logger *zerolog.Logger, connIndex uint8, req *http.Request, r
 
 	return ctx.
 		Str(logFieldOriginService, serviceName).
-		Interface(logFieldRule, rule).
+		Int(logFieldRule, rule).
 		Logger()
 }
 
